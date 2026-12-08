@@ -122,23 +122,45 @@ iframe {
   
 <!-- GOOGLE DRIVE = BHOIMALI PARIVAR DARPAN   //   SHEET = 17BEK{PW} 02_06 Family Data PID  APP SCRIPT  -->
 
-<script>
-  const iframe = document.getElementById("appFrame");
 
-  const loader = document.getElementById("loader");
+//   const iframe = document.getElementById("appFrame");
 
-/*
- * Iframe load होने के बाद loader हटाएँ
- */
+//   const loader = document.getElementById("loader");
+
+// /*
+//  * Iframe load होने के बाद loader हटाएँ
+//  */
+// iframe.addEventListener("load", function () {
+
+//   // थोड़ी smooth delay ताकि page अचानक न दिखे
+//   setTimeout(function () {
+//     loader.classList.add("hide");
+//   }, 300);
+
+// });
+
+
+
+
+  <script>
+const iframe = document.getElementById("appFrame");
+const loader = document.getElementById("loader");
+
 iframe.addEventListener("load", function () {
 
-  // थोड़ी smooth delay ताकि page अचानक न दिखे
-  setTimeout(function () {
-    loader.classList.add("hide");
-  }, 300);
+    setTimeout(function () {
+        loader.classList.add("hide");
+    }, 300);
 
 });
+
+// Backup: 20 सेकंड बाद Loader हटाएँ
+setTimeout(function () {
+    loader.classList.add("hide");
+}, 20000);
+
 </script>
+
 
 
 </body>
